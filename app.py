@@ -10,7 +10,6 @@ TEMPO_PARA_ADORMECER_MINUTOS = 15
 
 # --- Interface ---
 st.title("Calculadora de Ciclos de Sono 😴")
-st.write("Uma aplicação web para otimizar seu sono.")
 
 horario_despertar_input = st.time_input(
     "Qual horário você gostaria de acordar?",
@@ -55,4 +54,5 @@ if st.button("Calcular Horários Ideais"):
         st.write("Tente adormecer em um dos seguintes horários para acordar renovado(a):")
         for i, horario in enumerate(horarios_para_dormir):
             ciclos_correspondentes = num_ciclos - i
+
             st.markdown(f"**- {horario.strftime('%H:%M')}** (para um total de **{ciclos_correspondentes} ciclos**)")
